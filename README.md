@@ -9,7 +9,7 @@ An elegantly designed, animation-driven portfolio for an ML Engineer and AI Syst
 [![GSAP](https://img.shields.io/badge/GSAP-3.15-88CE02?logo=greensock&logoColor=white)](https://gsap.com/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 
-**[Live (V2)](https://fagunraithatha.dev)** · **[V1 Portfolio](https://portfolio-tau-swart-70.vercel.app/)** · **[GitHub](https://github.com/fagun98/)** · **[LinkedIn](https://www.linkedin.com/in/fagun-raithatha-4365a2178/)**
+**[Live (V2)](https://fagunraithatha.dev)** · **[V1 Portfolio](https://portfolio-tau-swart-70.vercel.app/)** · **[GitHub](https://github.com/fagun98/)** · **[LinkedIn](https://www.linkedin.com/in/fagunraithatha/)**
 
 <!-- Optional: add a screenshot after deploy -->
 <!-- ![Portfolio preview](./docs/preview.png) -->
@@ -254,7 +254,7 @@ This project was developed through AI-assisted pair programming with **Claude** 
 | Live site (V2) | [fagunraithatha.dev](https://fagunraithatha.dev) |
 | Portfolio V1 | [portfolio-tau-swart-70.vercel.app](https://portfolio-tau-swart-70.vercel.app/) |
 | GitHub | [github.com/fagun98](https://github.com/fagun98/) |
-| LinkedIn | [fagun-raithatha](https://www.linkedin.com/in/fagun-raithatha-4365a2178/) |
+| LinkedIn | [fagun-raithatha](https://www.linkedin.com/in/fagunraithatha/) |
 | Email | [fagun.raithatha28@gmail.com](mailto:fagun.raithatha28@gmail.com) |
 | Product | [smartpal.org](https://smartpal.org/) |
 

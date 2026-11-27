@@ -3,7 +3,7 @@ export const PERSONAL = {
   title: 'ML Engineer - AI Systems',
   location: 'Indianapolis, Indiana, USA',
   email: 'fagun.raithatha28@gmail.com',
-  linkedin: 'https://www.linkedin.com/in/fagun-raithatha-4365a2178/',
+  linkedin: 'https://www.linkedin.com/in/fagunraithatha/',
   github: 'https://github.com/fagun98/',
   product: 'https://smartpal.org/',
   tagline: 'I build the AI layer. From retrieval pipelines to agentic workflows, production to compliance.',
